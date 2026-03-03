@@ -1,0 +1,14 @@
+
+{
+  "name": "proyecto-cursor",
+  "version": "1.0.0",
+  "description": "Ejemplo de uso de cursores en Node.js con PostgreSQL",
+  "main": "cursor-100-batch.js",
+  "scripts": {
+    "start": "node cursor-100-batch.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.3",
+    "pg-cursor": "^2.10.0"
+  }
+}
