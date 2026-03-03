@@ -8,8 +8,8 @@ Aprender a utilizar cursores en Node.js para leer grandes volúmenes de datos de
 
 ## ¿Qué es un cursor?
 
-Un cursor permite recorrer resultados de una consulta SQL por partes (bloques),
-evitando cargar todos los registros en memoria al mismo tiempo.
+Un cursor permite recorrer resultados de una consulta SQL por partes (bloques, lotes, chunks),
+evitando cargar todos los registros en memoria del servidor de BD al mismo tiempo.
 
 ---
 

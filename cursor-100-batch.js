@@ -5,9 +5,9 @@ const Cursor = require('pg-cursor');
 const pool = new Pool({
   user: 'postgres',
   host: 'localhost',
-  database: 'mi_db',
-  password: 'password',
-  port: 5432,
+  database: 'biblioteca',
+  password: 'postgres',
+  port: 5433,
 });
 
 async function leerMensajesConCursor() {
@@ -16,9 +16,10 @@ async function leerMensajesConCursor() {
   try {
     console.log("Conexión establecida");
 
-    const cursor = client.query(
-      new Cursor('SELECT * FROM mensajes ORDER BY id')
-    );
+    //client.query("SELECT * FROM mensajes");
+    //client.query("SELECT * FROM mensajes WHERE id=$1", [1]);
+    //client.query({});
+    const cursor = client.query(new Cursor('SELECT * FROM mensajes ORDER BY id'));
 
     const batchSize = 100;
     let totalProcesados = 0;
